@@ -1,0 +1,477 @@
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+/* aplica a fonte no site todo */
+body {
+    font-family: "Roboto Slab", serif;
+    font-size: 20px;   /*Aumenta fonte global */
+}
+
+/* aumenta o tamanho do texto do menu */
+nav ul li {
+    font-size: 22px;   /* ajuste do menu */
+}
+
+/* aumentar e centralizar o texto da barra azul */
+nav {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+/* garantir que os links também usem a fonte */
+nav a {
+    font-family: "Roboto Slab", serif;
+    font-size: 22px;
+    font-weight: 600;   /* deixa mais forte como no print */
+    color: white;
+}
+
+/* aumentando os títulos */
+h1, h2, h3 {
+    font-size: 28px;
+    font-weight: 700;
+}
+/* ESTILO GERAL*/
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+h1, h2, h3 {
+    color: #1b2e59;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    margin: 10px; 
+}
+
+section {
+    padding: 120px 20px 60px;
+}
+
+/*  BARRA DE NAVEGAÇÃO */
+nav {
+    background: linear-gradient(90deg, #1b2e59, #234891);
+    padding: 20px 0 10px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+}
+
+nav h1 {
+    color: white;
+    text-align: left;
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 12px;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 6px 12px;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+nav ul li a:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+/*  CARDS  */
+.card-horizontal {
+  display: flex;
+  align-items: flex-start; /* alinha pelo topo */
+  gap: 20px;
+}
+
+.card-img {
+  height: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    margin-top: 15px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    animation: fade 0.4s ease;
+}
+
+/*  BOTÕES  */
+button {
+    background: #234891;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #345fca;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/*  INPUTS  */
+input[type="text"] {
+    width: 80%;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+    font-size: 15px;
+    padding: 10px;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+input[type="text"]:focus {
+    border-color: #234891;
+    outline: none;
+    box-shadow: 0 0 6px rgba(35,72,145,0.4);
+}
+
+/*  TABELAS  */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background: #234891;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+table tr:hover {
+    background: #e8efff;
+}
+
+table img {
+    border-radius: 8px;
+    border: 1px solid #999;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+}
+
+/*  ABAS  */
+.tabs {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.tabs button {
+    background: #ffffff;
+    color: #234891;
+    border: 2px solid #234891;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+.tabs button:hover {
+    background: #234891;
+    color: white;
+}
+
+.aba {
+    display: none;
+}
+
+.aba.ativa {
+    display: block;
+}
+
+/*  ANIMAÇÃO  */
+@keyframes fade {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/*  RESPONSIVIDADE  */
+@media (max-width: 700px) {
+    nav ul {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    table img {
+        width: 40px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+</style>
+
+
+<nav>
+  <h1>Reconhecimento Facial</h1>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#cadastro">Cadastro</a></li>
+    <li><a href="#reconhecimento">Reconhecimento</a></li>
+    <li><a href="#dashboard">Dashboard</a></li>
+  </ul>
+</nav>
+
+<section id="home">
+  <h2>Bem-vindo ao Sistema de Reconhecimento Facial</h2>
+<div class="card card-horizontal">
+  <img src="https://s2-g1.glbimg.com/CtcnI6u5L48go06SpFRXrgafGeE=/0x0:920x518/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/j/e/8vucD0TZ6MqWae5bG5ww/reconhecimento-facial.jpg"
+       alt="Reconhecimento Facial" class="card-img">
+  <div class="card-text">
+    <p>Este projeto é a entrega final do curso de Internet das Coisas, integrando conceitos de visão computacional, automação e segurança digital. A proposta é simples: permitir o controle de acesso por reconhecimento facial, utilizando uma interface web intuitiva, um banco de dados local e um microcontrolador Arduino para executar ações físicas como abrir uma porta ou liberar entrada.</p>
+    <p>A aplicação foi desenvolvida em Python com Flask, utilizando a biblioteca DeepFace para identificar rostos com precisão. O sistema é capaz de capturar imagens da webcam, cadastrar usuários, reconhecer rostos em tempo real e registrar todas as tentativas — autorizadas ou negadas — em um banco SQLite.</p>
+    <p>Além da inteligência embarcada, o projeto se comunica com o Arduino via porta serial, enviando comandos como "OPEN" sempre que um rosto autorizado é reconhecido. Isso permite que o sistema não apenas identifique, mas também aja fisicamente, fazendo com que o projeto possa evoluir para se integrar a uma fechadura inteligente. <br></p>
+  </div>
+</div>
+
+</div>
+</section>
+
+<section id="sobre">
+  <h1>Sobre o Projeto</h1>
+  <div class="card">
+    <h3>Projeto de controle de acesso com reconhecimento facial integrado ao Arduino.</h3>
+    <p>O projeto utilizou a metodologia ágil KanBan para auxiliar no desenvolvimento em grupo. A metodologia ágil Kanban é um sistema de gestão visual que usa quadros com colunas (como "A fazer", "Em andamento" e "Feito") para organizar e acompanhar o fluxo de trabalho de forma eficiente<br>
+
+<h4>Como funciona o sistema: </h4>
+Frontend Web: Interface em HTML/CSS/JavaScript que permite capturar imagens da webcam, cadastrar rostos e realizar verificações.<br>
+Backend Flask: Servidor Python que recebe as imagens, processa com DeepFace, consulta o banco de dados e envia comandos ao Arduino.<br>
+Banco de Dados SQLite: Armazena os rostos cadastrados e registra todas as tentativas de acesso.<br>
+Arduino: Recebe comandos via porta serial e executa ações físicas, como liberar uma trava ou acionar um servo motor.<br>
+
+      <h4>Principais funcionalidades:</h4>
+Cadastro facial com nome e imagem<br>
+Reconhecimento facial em tempo real<br>
+Registro de tentativas negadas<br>
+Dashboard com abas para visualizar autorizados, cadastrados e negados<br>
+Comunicação com Arduino para controle físico<br>
+
+      <h4>Sobre o grupo:</h4>
+O grupo é constituido por: Matheus Bernardes, Vinicius Francelino, Victor Sampaio e Vitor Gomes. Separamos as tarefas da seguinte forma: <br>
+      Matheus ficou responsável por desenvolver a maior parte dos sistemas, os códigos em python, HTML e CSS. <br>
+      Vinicius ficou responsável pelo relatório, código e circuito do arduino. <br>
+      Vitor Sampaio ficou responsável pela apresentação sobre a metodologia ágil e ajudou nos códigos em HTML. <br>
+      Vitor ficou responsável pela esquematização da metodologia ágil Kanban e como ela podia nos ajudar na organização e desenvolvimento do projeto, além de ajudar na criação da apresentação sobre a metodologia. <br>
+  </div>
+</section>
+
+<section id="cadastro">
+  <h2>Cadastro Facial</h2>
+  <div class="card">
+    <p>Faça a captura da sua imagem pela webcam para cadastro facial.</p>
+    <button onclick="abrirCaptura()">Iniciar Captura</button>
+    <div id="captura" style="display:none; margin-top:20px;">
+      <video id="video" width="350" autoplay></video><br>
+      <input id="nome" type="text" placeholder="Nome" style="padding:10px; margin-top:10px;"><br>
+      <button onclick="capturar()">Salvar Foto</button>
+      <canvas id="canvas" width="350" height="250" style="display:none;"></canvas>
+    </div>
+  </div>
+</section>
+
+<section id="reconhecimento">
+  <h2>Reconhecimento Facial</h2>
+  <div class="card">
+    <p>Capture uma imagem para verificar reconhecimento.</p>
+    <button onclick="abrirReconhecimento()">Iniciar Reconhecimento</button>
+    <div id="reconhecer" style="display:none; margin-top:20px;">
+      <video id="videoRecon" width="350" autoplay></video><br>
+      <button onclick="reconhecer()">Verificar</button>
+      <canvas id="canvasRecon" width="350" height="250" style="display:none;"></canvas>
+      <p id="resultado" style="margin-top:10px;"></p>
+    </div>
+  </div>
+</section>
+
+<section id="dashboard">
+  <h2>Dashboard - Banco de Dados</h2>
+  <div class="card">
+    <p>Aqui ficam os registros do SQLite.</p>
+
+    <!-- abas -->
+    <div class="tabs">
+      <button onclick="mostrarAba('autorizados')">Autorizados</button>
+      <button onclick="mostrarAba('cadastrados')">Cadastrados</button>
+      <button onclick="mostrarAba('negados')">Negados</button>
+    </div>
+
+    <div id="autorizados" class="aba ativa">
+      <h3>Autorizados</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th><th>Nome</th><th>Foto</th><th>Data</th><th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="tabelaAutorizados"></tbody>
+      </table>
+    </div>
+
+    <div id="cadastrados" class="aba">
+      <h3>Cadastrados</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th><th>Nome</th><th>Foto</th><th>Data</th><th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="tabelaCadastrados"></tbody>
+      </table>
+    </div>
+
+    <div id="negados" class="aba">
+      <h3>Tentativas Negadas</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th><th>Foto</th><th>Data</th>
+          </tr>
+        </thead>
+        <tbody id="tabelaTentativas"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<script>
+// função para mostrar a aba selecionada
+function mostrarAba(nome) {
+  document.querySelectorAll(".aba").forEach(div => div.classList.remove("ativa"));
+  document.getElementById(nome).classList.add("ativa");
+}
+
+// função para abrir a captura de vídeo
+function abrirCaptura() {
+  document.getElementById("captura").style.display = "block";
+  navigator.mediaDevices.getUserMedia({ video: true })
+    .then(stream => { document.getElementById("video").srcObject = stream; });
+}
+
+// função para capturar imagem e enviar ao servidor
+async function capturar() {
+  const nome = document.getElementById("nome").value;
+  if (!nome) return alert("Digite um nome!");
+  let video = document.getElementById("video");
+  let canvas = document.getElementById("canvas");
+  let ctx = canvas.getContext("2d");
+  ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+  const imagem = canvas.toDataURL("image/jpeg");
+  let resp = await fetch("http://localhost:5000/api/cadastrar", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ nome: nome, imagem: imagem })
+  });
+  let json = await resp.json();
+  alert(json.msg);
+  carregarAutorizados();
+}
+
+// função para abrir reconhecimento facial
+function abrirReconhecimento() {
+  document.getElementById("reconhecer").style.display = "block";
+  navigator.mediaDevices.getUserMedia({ video: true })
+    .then(stream => { document.getElementById("videoRecon").srcObject = stream; });
+}
+
+// função para reconhecer imagem capturada
+async function reconhecer() {
+  let video = document.getElementById("videoRecon");
+  let canvas = document.getElementById("canvasRecon");
+  let ctx = canvas.getContext("2d");
+  ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+  const imagem = canvas.toDataURL("image/jpeg");
+  let resp = await fetch("http://localhost:5000/api/reconhecer", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ imagem: imagem })
+  });
+  let json = await resp.json();
+  document.getElementById("resultado").innerText =
+    json.status === "autorizado" ? `Autorizado: ${json.nome}` : "Negado";
+  carregarTentativas();
+}
+
+// função para carregar lista de autorizados
+async function carregarAutorizados() {
+  const r = await fetch("http://localhost:5000/api/autorizados");
+  const dados = await r.json();
+  let tbody1 = document.getElementById("tabelaAutorizados");
+  let tbody2 = document.getElementById("tabelaCadastrados");
+  tbody1.innerHTML = "";
+  tbody2.innerHTML = "";
+  dados.forEach(d => {
+    const linha = `
+      <tr>
+        <td>${d.id}</td>
+        <td>${d.nome}</td>
+        <td><img src="/images/${d.caminho}" width="60" onerror="this.src='placeholder.jpg'"></td>
+        <td>${d.data}</td>
+        <td>${d.status}</td>
+      </tr>`;
+    tbody1.innerHTML += linha;
+    tbody2.innerHTML += linha;
+  });
+}
+
+// função para carregar tentativas de reconhecimento
+async function carregarTentativas() {
+  const r = await fetch("http://localhost:5000/api/tentativas");
+  const dados = await r.json();
+  let tabela = document.getElementById("tabelaTentativas");
+  tabela.innerHTML = "";
+  dados.forEach(d => {
+    tabela.innerHTML += `
+      <tr>
+        <td>${d.id}</td>
+        <td><img src="/images/${d.caminho}" width="60" onerror="this.src='placeholder.jpg'"></td>
+        <td>${d.data}</td>
+      </tr>`;
+  });
+}
+
+// função executada ao carregar a página
+window.onload = () => {
+  carregarAutorizados();
+  carregarTentativas();
+}
+</script>
+
